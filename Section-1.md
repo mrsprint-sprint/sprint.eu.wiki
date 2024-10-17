@@ -1,3 +1,7 @@
+# Content
+1. [Paragraph 1.1](#Paragraph-11)
+2. [Note](#Note)
+
 # Paragraph 1.1
 
 <div align="justify">
@@ -10,7 +14,7 @@ To make your work easier, there are several topic templates that represent the d
 | Reference | Use it to provide additional information, such as a table with reference values or additional information. |
 </div>
 
-## Note:
+## Note
 
 <img src="https://www.interhecs.com/wp-content/uploads/2016/01/technical-university-sofia-bulgaria.jpg"/>
 
