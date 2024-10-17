@@ -12,6 +12,8 @@ To make your work easier, there are several topic templates that represent the d
 
 ## Note:
 
+<img src="https://www.interhecs.com/wp-content/uploads/2016/01/technical-university-sofia-bulgaria.jpg"/>
+
 <div align="left">
    <a href="https://tu-sofia.bg">
 </div>
