@@ -1,12 +1,13 @@
 # Paragraph 1.1
 
-| col1 | col2 | col3 |
---- | --- | ---
-| text1 | text2 | text3 |
-| text11 | text21 | text31 |
+| Information type | Description |
+--- | ---
+| Concept | Use it to provide conceptual information, answering the question "What is this?". |
+| Task | Use it to provide instructional information, answering the question "How to do this?". |
+| Reference | Use it to provide additional information, such as a table with reference values or additional information. |
 
 ## Note:
 
 <div align="left">
-   <a href="https://tu-sofia.bg/">
+   <a href="https://tu-sofia.bg">
 </div>
