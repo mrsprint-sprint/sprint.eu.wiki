@@ -1,6 +1,8 @@
 # Paragraph 1.1
 
+<div align="justify">
 To make your work easier, there are several topic templates that represent the different information types you can use to write your software documentation. When writing your pages, make sure to keep the different types of information clearly separated. This means that you use.
+</div>
 
 | Information type | Description |
 --- | ---
